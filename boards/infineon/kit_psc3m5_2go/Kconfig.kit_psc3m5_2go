@@ -1,0 +1,7 @@
+# The Infineon PSOC™ Control C3M5 Compact Kit (KIT_PSC3M5_2go)
+
+# Copyright (c) 2025 Cypress Semiconductor Corporation.
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_KIT_PSC3M5_2GO
+	select SOC_PSC3M5FDS2AFQ1

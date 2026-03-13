@@ -1,0 +1,8 @@
+board:
+  name: kit_psc3m5_2go
+  full_name: PSOC™ Control C3M5 Compact Kit
+  vendor: infineon
+  socs:
+  - name: psc3m5fds2afq1
+    variants:
+    - name: 'ns'
